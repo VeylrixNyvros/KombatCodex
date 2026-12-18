@@ -1,0 +1,1 @@
+This is my first time ever making a website to put on GitHub I hope I didn't do bad please tell me what u think and please tell me what I need to improve if I make more interactive websites in the future. k bye
